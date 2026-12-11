@@ -9,7 +9,7 @@ x-lockdown: &lockdown
 
 services:
   lego:
-    image: "11notes/lego:5.9.0"
+    image: "11notes/lego:5.10.0"
     <<: *lockdown
     environment:
       TZ: "Europe/Zurich"
