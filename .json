@@ -3,7 +3,7 @@
   "name": "lego",
   "root": "/lego",
   "semver": {
-    "version": "5.10.2"
+    "version": "5.10.3"
   },
   "readme": {
     "description": "run LEGO on a schedule, rootless and distroless.",
